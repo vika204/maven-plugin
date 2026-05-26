@@ -1,0 +1,89 @@
+==================================================
+ FILE: Product.java
+ PATH: C:\Users\vika\Desktop\generator\src\main\java\com\romaniuk\entity\Product.java
+==================================================
+
+package com.romaniuk.entity;
+
+public class Product {
+
+    public static final String CATEGORY_CLOTHES = "CLOTHES";
+    private static final int MAX_DISCOUNT = 50;
+
+    private Long id;
+    private String title;
+    private Double price;
+    private int quantity;
+    private boolean isAvailable;
+
+    public String getProductInfo() {
+        return "Product: " + title + ", Price: " + price;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public int getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    public boolean isAvailable() {
+        return isAvailable;
+    }
+
+    public void setAvailable(boolean available) {
+        isAvailable = available;
+    }
+}
+
+
+==================================================
+ FILE: User.java
+ PATH: C:\Users\vika\Desktop\generator\src\main\java\com\romaniuk\entity\User.java
+==================================================
+
+package com.romaniuk.entity;
+
+public class User {
+    private Long id;
+    private String name;
+    private int age;
+
+    public User() {
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+}
+
+
